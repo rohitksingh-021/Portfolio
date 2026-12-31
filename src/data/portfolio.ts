@@ -65,6 +65,15 @@ export const PORTFOLIO = {
   about: {
     label: "02 / A LITTLE ABOUT ME",
     headingLines: ["Curious by nature.", "Engineer by practice."],
+    portrait: {
+      // Drop your photo at public/images/profile.jpg (or .png / .webp / .avif),
+      // or set a custom local path or image URL here.
+      src: "",
+      alt: "Rohit Kumar Singh",
+      label: "PORTRAIT / 01",
+      caption: "Rohit Kumar Singh",
+      meta: "Mirzapur, IN",
+    },
     paragraphs: [
       "I'm Rohit Kumar Singh, a B.Tech Information Technology student at SAREC, Mirzapur focused on software engineering, AI/ML, and full-stack product development.",
       "I enjoy building systems that go beyond demos — applications designed around real workflows, useful abstractions, reliable APIs, intelligent data retrieval, and practical user experiences.",

@@ -1,7 +1,11 @@
 import { PORTFOLIO } from "@/data/portfolio";
+import { resolvePortraitSrc } from "@/lib/portrait";
 import { Reveal, SectionHeader } from "./MotionPrimitives";
+import { PortraitFrame } from "./PortraitFrame";
 
 export function About() {
+  const portraitSrc = resolvePortraitSrc(PORTFOLIO.about.portrait.src);
+
   return (
     <section
       id="about"
@@ -15,7 +19,16 @@ export function About() {
               heading={PORTFOLIO.about.headingLines}
               className="mb-0"
             />
-            <Reveal delay={0.12} className="mt-8 border-t border-[#DEDDD7] pt-6">
+            <Reveal delay={0.08} className="mt-8">
+              <PortraitFrame
+                src={portraitSrc}
+                alt={PORTFOLIO.about.portrait.alt}
+                label={PORTFOLIO.about.portrait.label}
+                caption={PORTFOLIO.about.portrait.caption}
+                meta={PORTFOLIO.about.portrait.meta}
+              />
+            </Reveal>
+            <Reveal delay={0.14} className="mt-8 border-t border-[#DEDDD7] pt-6">
               <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-[#77756F]">
                 Education & Base
               </p>
