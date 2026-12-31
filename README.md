@@ -2,6 +2,8 @@
 
 > *"Minimal in appearance. Powerful in execution."*
 
+**Live Site:** [portfolioo-chi-one.vercel.app](https://portfolioo-chi-one.vercel.app/)
+
 An editorial-style personal developer portfolio built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**. Designed to showcase software engineering work across full-stack development, AI/RAG systems, and backend architecture with a restrained Swiss-editorial visual identity and live GitHub integration.
 
 ---
@@ -110,15 +112,14 @@ All portfolio copy and project details are separated from the UI components:
 
 ## Deployment
 
-Deploy directly on [Vercel](https://vercel.com):
+Deployed on **Vercel** with automatic deployments from the `main` branch:
 
-1. Import the `rohitksingh-021/Portfolio` repository in Vercel.
-2. *(Optional)* Add `GITHUB_TOKEN` under **Project Settings → Environment Variables**.
-3. Click **Deploy**—every push to `main` automatically rebuilds and updates the live site.
+- **Production URL:** [https://portfolioo-chi-one.vercel.app/](https://portfolioo-chi-one.vercel.app/)
+- *(Optional)* Add `GITHUB_TOKEN` under **Vercel Project Settings → Environment Variables** to raise the GitHub API rate limit.
 
 ---
 
 ## Connect
 
+- **Live Portfolio:** [portfolioo-chi-one.vercel.app](https://portfolioo-chi-one.vercel.app/)
 - **GitHub:** [github.com/rohitksingh-021](https://github.com/rohitksingh-021)
-- **Live Site:** *(Add your Vercel URL here once deployed)*
