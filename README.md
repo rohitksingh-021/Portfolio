@@ -115,7 +115,7 @@ All portfolio copy and project details are separated from the UI components:
 Deployed on **Vercel** with automatic deployments from the `main` branch:
 
 - **Production URL:** [https://portfolioo-chi-one.vercel.app/](https://portfolioo-chi-one.vercel.app/)
-- *(Optional)* Add `GITHUB_TOKEN` under **Vercel Project Settings → Environment Variables** to raise the GitHub API rate limit.
+- *(Can be Optional)* Add `GITHUB_TOKEN` under **Vercel Project Settings → Environment Variables** to raise the GitHub API rate limit.
 
 ---
 
