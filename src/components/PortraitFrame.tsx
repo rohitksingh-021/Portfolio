@@ -24,52 +24,41 @@ export function PortraitFrame({
   return (
     <figure className="group w-full max-w-[316px]">
       {showImage && src ? (
-        <div className="relative pt-12">
-          {/* Architectural Background Frame */}
-          <div className="relative h-[276px] w-full border border-[#DEDDD7] bg-[#EFEDE7]/75">
+        <div className="relative w-full">
+          {/* Architectural Background Frame occupying the lower 75% */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 bottom-0 h-[75%] border border-[#DEDDD7] bg-[#EFEDE7]/75"
+          >
             {/* Subtle Swiss crosshair grid */}
-            <span
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-x-0 top-1/2 h-px bg-[#DEDDD7]/80"
-            />
-            <span
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-y-0 left-1/2 w-px bg-[#DEDDD7]/80"
-            />
+            <span className="absolute inset-x-0 top-1/2 h-px bg-[#DEDDD7]/80" />
+            <span className="absolute inset-y-0 left-1/2 w-px bg-[#DEDDD7]/80" />
 
             {/* Top-left editorial label inside open quadrant */}
             <div className="relative z-10 flex items-center gap-2 p-3.5 text-[10px] uppercase tracking-[0.18em] text-[#77756F]">
               <span className="h-1.5 w-1.5 rounded-full bg-[#A3C66B]" />
               <span>{label}</span>
             </div>
-
-            {/* Bottom-left subtle registration mark */}
-            <span
-              aria-hidden="true"
-              className="pointer-events-none absolute bottom-3 left-3.5 text-[9px] uppercase tracking-[0.16em] text-[#77756F]/70"
-            >
-              B&amp;W / 02.1
-            </span>
           </div>
 
-          {/* Out-of-frame monochrome cutout anchored flush to bottom & right border */}
-          <div className="pointer-events-none absolute right-0 bottom-0 z-10 h-[324px] w-[212px]">
+          {/* Out-of-frame monochrome cutout anchored to bottom, head breaks above top frame */}
+          <div className="relative z-10 aspect-[864/1054] w-full">
             <Image
               src={src}
               alt={alt}
               fill
               unoptimized
               priority
-              sizes="212px"
+              sizes="(max-width: 640px) 100vw, 316px"
               onError={() => setHasError(true)}
-              className="origin-bottom-right object-contain object-bottom grayscale drop-shadow-[-6px_8px_16px_rgba(25,25,25,0.12)] transition-transform duration-500 ease-out group-hover:scale-[1.025]"
+              className="origin-bottom object-contain object-bottom grayscale drop-shadow-[0_10px_18px_rgba(25,25,25,0.12)] transition-transform duration-500 ease-out group-hover:scale-[1.02]"
             />
           </div>
 
-          {/* Crisp foreground right & bottom frame edges */}
+          {/* Crisp foreground left, right & bottom borders (top stays behind head) */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-[276px] border-r border-b border-[#DEDDD7]"
+            className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-[75%] border-x border-b border-[#DEDDD7]"
           />
         </div>
       ) : (
